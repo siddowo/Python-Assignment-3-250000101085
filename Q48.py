@@ -1,0 +1,5 @@
+t1 = (1, 2)
+t2 = (3, 4)
+print("Concatenation:", t1 + t2)
+print("Repetition:", t1 * 3)
+print("Slicing:", (t1 + t2)[1:3])
